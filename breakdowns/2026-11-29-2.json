@@ -1,0 +1,65 @@
+{
+ "shots": [
+  {
+   "n": 4,
+   "from": 3.4,
+   "to": 5.5,
+   "excerpt": "Low angle medium shot, he slowly lifts his chin. MUST SHOW: glowing pale green concentric ripple rings pulse out behind his head, dozens of bullets hang around him, tips inward.",
+   "highlight": [
+    "Low angle medium shot",
+    "glowing pale green concentric ripple rings",
+    "tips inward"
+   ],
+   "voice": "Shot 4. A low angle makes him look huge, and green ripple rings pulse out behind his head while the bullets close in."
+  },
+  {
+   "n": 7,
+   "from": 9.0,
+   "to": 11.8,
+   "excerpt": "Slow motion side medium close-up. He arches far back; a single green-tipped bullet glides right to left just above his face, hair whipping back, glass shards floating.",
+   "highlight": [
+    "Slow motion side medium close-up",
+    "arches far back",
+    "a single green-tipped bullet"
+   ],
+   "voice": "Shot 7. Real slow motion from the side. He bends far back and one bullet glides right over his face."
+  },
+  {
+   "n": 9,
+   "from": 13.5,
+   "to": 15.7,
+   "excerpt": "Front medium shot, total stillness: hundreds of bullets frozen in a swirling radial pattern, his finger touching one tip. He flicks it, and every bullet shatters at once with strobe flash cuts.",
+   "highlight": [
+    "Front medium shot",
+    "swirling radial pattern",
+    "strobe flash cuts"
+   ],
+   "voice": "Shot 9. Hundreds of frozen bullets, one flick of his finger, and strobe flash cuts sell the explosion."
+  },
+  {
+   "n": 15,
+   "from": 19.5,
+   "to": 21.3,
+   "excerpt": "Midair side view, green sky, slab tips far below. He flies left to right, rotates slowly at the peak, then whips into a fast tucked backflip. Tracking shot.",
+   "highlight": [
+    "Midair side view",
+    "rotates slowly at the peak",
+    "fast tucked backflip"
+   ],
+   "voice": "Shot 15. A tracking shot in midair. Slow at the peak, then a fast backflip, so the speed change feels powerful."
+  },
+  {
+   "n": 22,
+   "from": 26.3,
+   "to": 29.0,
+   "excerpt": "Extreme wide to the horizon. MUST SHOW: a massive pale green tornado funnel touching down on hundreds of concrete slabs, shattering them and sucking the fragments up.",
+   "highlight": [
+    "Extreme wide to the horizon",
+    "massive pale green tornado funnel",
+    "sucking the fragments up"
+   ],
+   "voice": "Shot 22. An extreme wide shot. His spin becomes a giant green tornado that wipes out every slab."
+  }
+ ],
+ "outro_voice": "The full prompt is in the caption. Follow Mira AI for a new one every day."
+}
