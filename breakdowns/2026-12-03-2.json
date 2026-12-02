@@ -1,0 +1,65 @@
+{
+ "shots": [
+  {
+   "n": 2,
+   "from": 2.1,
+   "to": 4.5,
+   "excerpt": "Tight over-the-shoulder close-up, very slow push-in onto the Iron Warrior's helmet. The V-shaped visor line ignites, from dark to glowing bright cyan-white within one second.",
+   "highlight": [
+    "over-the-shoulder close-up",
+    "very slow push-in",
+    "glowing bright cyan-white"
+   ],
+   "voice": "Shot 2. A tight close-up with a very slow push-in, and the visor ignites in one second."
+  },
+  {
+   "n": 5,
+   "from": 6.1,
+   "to": 10.6,
+   "excerpt": "Wide, then a steady push-in to chest-up: the Iron Warrior settles into a stance and extends a fist to camera. Dozens of concrete chunks hang and drift in mid-air around him.",
+   "highlight": [
+    "steady push-in",
+    "extends a fist",
+    "hang and drift in mid-air"
+   ],
+   "voice": "Shot 5. Naming the floating debris and its size is what keeps those rocks hanging in the air."
+  },
+  {
+   "n": 9,
+   "from": 18.8,
+   "to": 20.8,
+   "excerpt": "Medium shot, slightly low: the Crimson Warrior slams the Iron Warrior back against a concrete column. A spider-web crack crater bursts open in the column, dust puffing out.",
+   "highlight": [
+    "slightly low",
+    "slams",
+    "spider-web crack crater"
+   ],
+   "voice": "Shot 9. Cause and effect: the slam comes first, then the column cracks behind his back."
+  },
+  {
+   "n": 11,
+   "from": 21.3,
+   "to": 23.8,
+   "excerpt": "Wide locked-off shot: the Iron Warrior sprints at a column, runs two steps up its side and launches off it into a full-body flying kick across the room.",
+   "highlight": [
+    "Wide locked-off shot",
+    "runs two steps up its side",
+    "flying kick"
+   ],
+   "voice": "Shot 11. A locked-off wide shot lets the whole wall-run and flying kick play out in one frame."
+  },
+  {
+   "n": 13,
+   "from": 25.0,
+   "to": 30.1,
+   "excerpt": "The Iron Warrior smashes through the floor-to-ceiling glass, the pane explodes into glittering shards and he falls toward the city. Slow crane up behind an armored figure watching.",
+   "highlight": [
+    "explodes into glittering shards",
+    "falls toward the city",
+    "Slow crane up"
+   ],
+   "voice": "Shot 13. The glass explodes, he drops, and a slow crane up reveals someone watching from behind."
+  }
+ ],
+ "outro_voice": "The full prompt is in the caption. Follow Mira AI for a new one every day."
+}
