@@ -1,0 +1,36 @@
+{
+  "url": "https://youmind.com/video-prompts/superhero-warrior-battle-prompt-14198",
+  "source": "youmind",
+  "slug": "superhero-warrior-battle-prompt-14198",
+  "title": "Green vs Black Warrior Superhero Battle",
+  "video_url": "https://cms-assets.youmind.com/media/1795848849515_4y65gs_Green-vs-Black-Warrior-Superhero-Battle.mp4",
+  "x_post": "https://x.com/itsSaira_1/status/2126543654114267208",
+  "user_pick": true,
+  "pick_order": 1,
+  "duration": 30.09,
+  "width": 1276,
+  "height": 718,
+  "cuts": [
+    2.08,
+    2.12,
+    4.46,
+    5.38,
+    6.12,
+    10.62,
+    11.62,
+    16.0,
+    18.79,
+    21.33,
+    25.04,
+    25.08
+  ],
+  "frame_grids": [
+    "frames_1.jpg",
+    "frames_2.jpg"
+  ],
+  "text_strips": [
+    "text_1.jpg",
+    "text_2.jpg"
+  ],
+  "model": "Seedance 2.5"
+}
