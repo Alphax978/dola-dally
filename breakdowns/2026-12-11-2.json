@@ -1,0 +1,65 @@
+{
+ "shots": [
+  {
+   "n": 1,
+   "from": 0.0,
+   "to": 1.8,
+   "excerpt": "Close-up, locked-off, of the nun dead centre, eyes closed, palms pressed together in prayer. The demon's glowing horned head forms in the darkness behind her shoulder, smoke billowing.",
+   "highlight": [
+    "Close-up, locked-off",
+    "palms pressed together in prayer",
+    "glowing horned head"
+   ],
+   "voice": "Shot 1. A locked-off close-up of her praying, while the demon quietly appears in the darkness behind her shoulder."
+  },
+  {
+   "n": 11,
+   "from": 8.1,
+   "to": 9.8,
+   "excerpt": "Medium shot, slow push-in. Her eyes open and hard; she sweeps her right hand out, a blue spark ignites and a long glowing ice-blue energy blade forms in front of her.",
+   "highlight": [
+    "slow push-in",
+    "blue spark ignites",
+    "glowing ice-blue energy blade"
+   ],
+   "voice": "Shot 11. A slow push-in as she opens her eyes. One sweep of her hand, and the blue energy sword forms."
+  },
+  {
+   "n": 14,
+   "from": 11.4,
+   "to": 13.4,
+   "excerpt": "One continuous wide side tracking shot: she flies at the demon, blue sword thrust forward, sparks showering; the demon crashes into the foreground and she lands in a low crouch.",
+   "highlight": [
+    "continuous wide side tracking shot",
+    "sparks showering",
+    "low crouch"
+   ],
+   "voice": "Shot 14. One continuous tracking shot. She flies in, the demon crashes into the foreground, and she lands low."
+  },
+  {
+   "n": 22,
+   "from": 18.1,
+   "to": 19.2,
+   "excerpt": "Wide symmetrical shot down the nave: white-gold beams fire from every column and converge on the demon, which sinks to its knees; the frame flares to bright orange-white.",
+   "highlight": [
+    "Wide symmetrical shot",
+    "converge on the demon",
+    "flares to bright orange-white"
+   ],
+   "voice": "Shot 22. A perfectly symmetrical wide shot. Beams from every column hit the demon at once, and the frame flares orange."
+  },
+  {
+   "n": 28,
+   "from": 22.9,
+   "to": 26.4,
+   "excerpt": "Fast pull-back into a wide symmetrical shot: the small nun stands still at left, the giant demon wrapped in silvery-white threads stretched to every column, each anchored by a twinkling star point.",
+   "highlight": [
+    "Fast pull-back",
+    "silvery-white threads",
+    "twinkling star point"
+   ],
+   "voice": "Shot 28. A fast pull-back reveals the payoff. The tiny nun stands still while the giant is tied to every column."
+  }
+ ],
+ "outro_voice": "The full prompt is in the caption. Follow Mira AI for a new one every day."
+}
